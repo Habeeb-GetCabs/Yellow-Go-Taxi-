@@ -601,7 +601,7 @@ export const PrivacyPolicyPage: React.FC<PageNavProps> = ({ onNavigate }) => {
     <>
       <SeoHead
         title="Privacy Policy | Yellow Go Taxi Coimbatore"
-        description="Privacy Policy for Yellow Go Taxi explaining how customer booking form inputs, contact enquiries, and analytics/advertising data are handled."
+        description="Read how Yellow Go Taxi handles information used for trip estimates, booking enquiries, WhatsApp contact, route services, and website measurement."
         canonicalPath="/privacy-policy/"
         breadcrumbs={[
           { name: 'Home', path: '/' },
@@ -623,8 +623,7 @@ export const PrivacyPolicyPage: React.FC<PageNavProps> = ({ onNavigate }) => {
             Privacy Policy
           </h1>
           <p className="mt-2 text-xs sm:text-sm text-slate-300">
-            Configurable Policy Template — Requires Owner Review &amp; Final Approval Before Live
-            Launch
+            Last updated: 23 December 2026
           </p>
         </div>
       </section>
@@ -632,67 +631,124 @@ export const PrivacyPolicyPage: React.FC<PageNavProps> = ({ onNavigate }) => {
       <section className="py-12 bg-[#F7F6F1]">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
           <div className="rounded-2xl border-2 border-[#D8DFE8] bg-white p-6 sm:p-10 space-y-6 text-sm sm:text-base text-[#263241] leading-relaxed shadow-sm">
-            <div className="rounded-xl border-2 border-[#FFC400] bg-[#F7F6F1] p-4 text-xs text-[#263241]">
-              <strong className="text-[#111820]">Owner Approval Notice:</strong> Sections regarding
-              data retention periods, official grievance contact email, and third-party
-              analytics/advertising processors must be reviewed and confirmed by the business owner
-              before connecting live campaigns.
-            </div>
+            <p>
+              This policy explains how {business.name} handles information when you visit
+              yellowgotaxi.com, use the trip estimator, or contact the dispatch team. Please do not
+              include payment card details, passwords, or other unnecessary sensitive information
+              in a booking enquiry.
+            </p>
 
             <div className="space-y-2">
-              <h2 className="text-lg font-extrabold text-[#111820]">
-                1. Information Collected Through Booking &amp; Contact Forms
-              </h2>
+              <h2 className="text-lg font-extrabold text-[#111820]">1. Information You Provide</h2>
               <p>
-                When you use the trip fare calculator or contact form on the {business.name} website,
-                we ask only for the information necessary to estimate your route and respond to your
-                booking enquiry:
+                Depending on how you use the website, information you choose to enter may include
+                your name, telephone number, pickup and destination addresses, travel date and time,
+                trip type, duration, passenger or luggage requirements, and other details you add
+                to an enquiry.
               </p>
-              <ul className="list-disc list-inside space-y-1">
-                <li>Your name and mobile telephone number.</li>
-                <li>Selected trip type (Local, Hourly Rental, Outstation Drop, or Round Trip).</li>
-                <li>Pickup location, drop destination, travel date, and trip duration.</li>
-              </ul>
-            </div>
-
-            <div className="space-y-2">
-              <h2 className="text-lg font-extrabold text-[#111820]">
-                2. How We Use Your Booking Enquiry Information
-              </h2>
               <p>
-                Information entered into the calculator is used to compute an estimated road-route
-                fare and, when you choose to proceed, to pre-fill a WhatsApp or direct booking
-                enquiry message addressed to {business.name}. We do not sell or rent customer phone
-                numbers or travel itineraries to third-party marketers.
+                You can browse the public pages without entering these booking details. Please share
+                only information needed to respond to your travel request.
               </p>
             </div>
 
             <div className="space-y-2">
-              <h2 className="text-lg font-extrabold text-[#111820]">
-                3. Mapping, Analytics &amp; Advertising Technologies
-              </h2>
-              <p>When configured by the website owner, this website may use:</p>
+              <h2 className="text-lg font-extrabold text-[#111820]">2. How Information Is Used</h2>
+              <p>Information supplied for a trip enquiry may be used to:</p>
               <ul className="list-disc list-inside space-y-1">
-                <li>
-                  <strong>Route &amp; Geocoding Services:</strong> To resolve road distances between
-                  your selected pickup and drop points.
-                </li>
-                <li>
-                  <strong>Google Analytics 4 (GA4) &amp; Google Ads Conversion Tracking:</strong> To
-                  measure aggregate website traffic and user interactions (such as booking form
-                  submissions or WhatsApp enquiry clicks) in compliance with applicable consent and
-                  privacy regulations.
-                </li>
+                <li>calculate an indicative road-route distance and fare estimate;</li>
+                <li>review your requested pickup, destination, date, and service requirements;</li>
+                <li>respond to your call or booking enquiry and check vehicle availability; and</li>
+                <li>maintain the security and proper operation of the website.</li>
               </ul>
+              <p>
+                A fare shown by the estimator is not a booking confirmation. Dispatch must confirm
+                availability and the final trip details with you.
+              </p>
             </div>
 
             <div className="space-y-2">
-              <h2 className="text-lg font-extrabold text-[#111820]">
-                4. Contact for Privacy Requests
-              </h2>
+              <h2 className="text-lg font-extrabold text-[#111820]">3. WhatsApp and Other Service Providers</h2>
               <p>
-                For questions regarding your personal data, please contact {business.name} via the
-                official email or telephone number published on our Contact Us page.
+                If you choose a WhatsApp booking action, the website opens WhatsApp with the trip
+                details prepared for you to review and send. WhatsApp is operated by a separate
+                provider and its own privacy terms apply once you use that service. You may also
+                contact dispatch by telephone.
+              </p>
+              <p>
+                The route estimator may use third-party mapping and route services to look up
+                addresses or road distances. Those providers may process the location information
+                needed to return a route. Their own privacy policies govern their services.
+              </p>
+            </div>
+
+            <div className="space-y-2">
+              <h2 className="text-lg font-extrabold text-[#111820]">4. Website Measurement and Advertising</h2>
+              <p>
+                The website includes Google advertising measurement technology. Such technologies
+                may process information such as browser or device data, page activity, and
+                interactions with booking or contact links to measure advertising and website
+                performance. Google’s privacy information explains how Google handles data in its
+                services.
+              </p>
+              <p>
+                Your browser settings may provide controls for cookies and similar technologies.
+                Blocking them may affect some measurement features but should not prevent access to
+                the main informational pages.
+              </p>
+            </div>
+
+            <div className="space-y-2">
+              <h2 className="text-lg font-extrabold text-[#111820]">5. Sharing and Data Security</h2>
+              <p>
+                Information is shared with a service provider only where that provider is involved
+                in a feature you choose to use, such as route lookup, WhatsApp, or website
+                measurement, or where disclosure is required by applicable law. We do not ask you
+                to send payment card details through the trip enquiry form or WhatsApp booking
+                message.
+              </p>
+              <p>
+                We take reasonable steps to protect information handled through our website and
+                dispatch channels. No internet transmission or electronic storage method can be
+                guaranteed to be completely secure.
+              </p>
+            </div>
+
+            <div className="space-y-2">
+              <h2 className="text-lg font-extrabold text-[#111820]">6. Retention and Your Requests</h2>
+              <p>
+                Enquiry information should be kept only for as long as reasonably needed to handle
+                the request, provide the service, meet legal obligations, and resolve disputes.
+                The applicable period may depend on the nature of the enquiry and any resulting
+                booking.
+              </p>
+              <p>
+                You may contact us to ask about information associated with your enquiry or to
+                request correction or deletion where applicable law permits. We may need to verify
+                your identity before acting on a request, and some records may need to be retained
+                where required by law.
+              </p>
+            </div>
+
+            <div className="space-y-2">
+              <h2 className="text-lg font-extrabold text-[#111820]">7. Children’s Privacy</h2>
+              <p>
+                The website and booking enquiry services are intended for people arranging travel,
+                not for children to submit personal information independently. A parent or
+                responsible adult should make travel enquiries on a child’s behalf.
+              </p>
+            </div>
+
+            <div className="space-y-2">
+              <h2 className="text-lg font-extrabold text-[#111820]">8. Contact</h2>
+              <p>
+                For privacy questions or requests, contact {business.name} at{' '}
+                {hasConfirmedPhone() ? business.phone : 'the telephone number shown on our Contact page'}.
+                Our service area is {business.city}, {business.state}, India.
+              </p>
+              <p>
+                This policy may be updated when website features, service providers, or applicable
+                requirements change. The latest version will be published on this page.
               </p>
             </div>
           </div>
@@ -701,6 +757,7 @@ export const PrivacyPolicyPage: React.FC<PageNavProps> = ({ onNavigate }) => {
     </>
   );
 };
+
 
 /* ============================================================================
  * TERMS & CONDITIONS PAGE (/terms-and-conditions/)
