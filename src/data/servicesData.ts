@@ -73,6 +73,55 @@ export const TAXI_SERVICES: ServicePageData[] = [
     ],
   },
   {
+    id: 'airport-taxi',
+    slug: 'airport-taxi',
+    path: '/services/airport-taxi/',
+    tripType: 'local',
+    title: 'Airport Taxi',
+    shortDescription: 'Pre-booked airport pickups and drop-offs between Coimbatore International Airport and destinations across the city.',
+    metaTitle: 'Coimbatore Airport Taxi | Airport Pickup & Drop | Yellow Go Taxi',
+    metaDescription:
+      'Arrange a Coimbatore airport taxi for arrivals and departures, with direct pickup and drop-off enquiries, route-based fare estimates, and WhatsApp booking.',
+    h1: 'Coimbatore Airport Taxi Service',
+    introParagraph:
+      'Plan your airport transfer between Coimbatore International Airport and your home, hotel, office, railway station, or another city destination. Share your flight-related pickup plan, passenger count, and luggage requirements when you enquire so dispatch can confirm vehicle availability and the suitable pickup arrangement.',
+    imageFilename: 'service-local.webp',
+    imageAlt: 'Comfortable sedan prepared for a Coimbatore airport taxi pickup or drop-off',
+    idealFor: [
+      'Airport arrivals travelling to Gandhipuram, Peelamedu, R.S. Puram, and other Coimbatore areas',
+      'Departures from homes, hotels, offices, and railway station connections',
+      'Families and business travellers who prefer to arrange a cab before travel',
+      'Visitors needing a direct transfer from the airport to an outstation destination',
+    ],
+    howItWorksNotes: [
+      'Choose Airport Taxi and enter your pickup and destination details in the trip estimator.',
+      'For an arrival pickup, include your flight arrival details and a reachable contact number in your enquiry.',
+      'Send the estimate by WhatsApp or call the dispatch team to confirm vehicle availability and the final pickup arrangement.',
+    ],
+    bookingDefaults: {
+      tripType: 'local',
+      pickup: 'Coimbatore International Airport (CJB)',
+      drop: 'Gandhipuram, Coimbatore',
+    },
+    faqs: [
+      {
+        question: 'Can I pre-book an airport pickup?',
+        answer:
+          'Yes. Send your expected arrival date, flight details, passenger count, luggage requirements, and destination so the dispatch team can check availability and confirm the pickup.',
+      },
+      {
+        question: 'Can I book a taxi to Coimbatore Airport?',
+        answer:
+          'Yes. Enter your pickup address and Coimbatore International Airport as the destination, then contact dispatch to confirm the booking and pickup time.',
+      },
+      {
+        question: 'Is the online fare estimate a confirmed booking?',
+        answer:
+          'No. The calculator provides an estimate only. Your trip is confirmed after the dispatch team checks availability and agrees the final fare and pickup details.',
+      },
+    ],
+  },
+  {
     id: 'hourly-rental',
     slug: 'hourly-rental',
     path: '/services/hourly-rental/',
