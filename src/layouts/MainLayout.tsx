@@ -12,7 +12,7 @@ export interface MainLayoutProps {
 
 export const MainLayout: React.FC<MainLayoutProps> = ({ children }) => {
   const cleanWa = sanitizeWhatsappNumber(business.whatsapp);
-  const phone = business.phone.replace(/[^\\d+]/g, '');
+  const phone = business.phone.replace(/[^\d+]/g, '');
 
   return (
     <div className="min-h-screen flex flex-col bg-[#F7F6F1] text-[#263241]">
