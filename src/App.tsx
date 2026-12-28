@@ -8,7 +8,8 @@ export interface AppProps {
 }
 
 export function App({ initialPath }: AppProps = {}) {
-  const isNotFoundDocument = initialPath === '/404/';
+  const requestedPath = initialPath ?? (typeof window !== 'undefined' ? window.location.pathname : '/');
+  const isNotFoundDocument = requestedPath !== '/';
   return (
     <MainLayout currentPath={isNotFoundDocument ? '/404/' : '/'}>
       {isNotFoundDocument ? (
