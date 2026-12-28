@@ -9,7 +9,9 @@ export interface AppProps {
 
 export function App({ initialPath }: AppProps = {}) {
   const requestedPath = initialPath ?? (typeof window !== 'undefined' ? window.location.pathname : '/');
-  const isNotFoundDocument = requestedPath !== '/';
+  const normalizedPath = requestedPath.replace(/\\/+$/, '') || '/';
+  const adLandingPaths = new Set(['/services/local-taxi', '/services/outstation-drop', '/services/hourly-rental']);
+  const isNotFoundDocument = normalizedPath !== '/' && !adLandingPaths.has(normalizedPath);
   return (
     <MainLayout currentPath={isNotFoundDocument ? '/404/' : '/'}>
       {isNotFoundDocument ? (
