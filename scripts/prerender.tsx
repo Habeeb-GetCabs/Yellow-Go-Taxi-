@@ -37,7 +37,7 @@ function runPrerender() {
   // Only the homepage and the standard 404 document are generated below.
   let generatedCount = 0;
 
-  for (const route of [HOME_ROUTE, {
+  const adLandingRoutes: RouteMeta[] = [\n    '/services/local-taxi/',\n    '/services/outstation-drop/',\n    '/services/hourly-rental/',\n  ].map((routePath) => ({ ...HOME_ROUTE, routePath, noindex: true }));\n\n  for (const route of [HOME_ROUTE, ...adLandingRoutes, {
     routePath: '/404/',
     title: 'Page Not Found | Yellow Go Taxi',
     description: 'The requested page could not be found.',
