@@ -26,6 +26,8 @@
       content="Plan your journey in Coimbatore with Yellow Go Taxi. Convenient booking experience, transparent trip fare estimates for local, hourly, outstation drop, and round-trip tours."
     />
     <meta name="twitter:image" content="https://yellowgotaxi.com/images/hero-suv.webp" />
+    <!-- Prioritize the above-the-fold hero image so it can start downloading immediately. -->
+    <link rel="preload" as="image" href="/images/hero-suv.webp" fetchpriority="high" />
     <!-- Brand Favicon References (Upload final assets to /public/images/ and /public/) -->
     <link rel="icon" href="/images/favicon.ico" sizes="any" />
     <link rel="icon" href="/images/favicon.svg" type="image/svg+xml" />
@@ -33,13 +35,21 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
     <meta name="theme-color" content="#FFC400" />
-    <!-- Google Fonts: Plus Jakarta Sans (Display & UI), Noto Sans Tamil (Tamil Script) + JetBrains Mono (Tabular Fares & Metrics) -->
+    <!-- Google Fonts are non-critical; load them asynchronously to avoid blocking first paint. -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
+      rel="preload"
+      as="style"
       href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Noto+Sans+Tamil:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
+      onload="this.onload=null;this.rel='stylesheet'"
     />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Noto+Sans+Tamil:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      />
+    </noscript>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18519949735"></script>
     <script>
