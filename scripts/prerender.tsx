@@ -33,10 +33,8 @@ function runPrerender() {
   }
 
   const templateHtml = fs.readFileSync(templatePath, 'utf-8');
-  // Build a single customer-facing page. The other page components and data remain in src/.
-  for (const entry of fs.readdirSync(distDir, { withFileTypes: true })) {
-    if (entry.isDirectory()) fs.rmSync(path.join(distDir, entry.name), { recursive: true, force: true });
-  }
+  // Vite creates a clean dist directory before prerendering; keep its assets and public files intact.
+  // Only the homepage and the standard 404 document are generated below.
   let generatedCount = 0;
 
   for (const route of [HOME_ROUTE, {
